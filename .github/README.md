@@ -104,6 +104,8 @@ The bridge only listens on `127.0.0.1` behind a random token, rejects web pages,
 
 After that Renuxcord updates itself, and puts itself back after Discord updates.
 
+On **Discord Phoenix**, Discord's new native app, use **[Renuxcord RUST](https://github.com/Renuxchan/Renuxcord-RUST)** instead. It's the security-hardened Renuxcord mod for Phoenix, with its own Windows installer.
+
 <details>
 <summary><b>Windows, step by step</b></summary>
 <br>

@@ -35,7 +35,7 @@ import { IS_WINDOWS } from "@utils/constants";
 import { Margins } from "@utils/margins";
 import { relaunch } from "@utils/native";
 import { promptToRestart } from "@utils/promptToRestart";
-import { RENUXCORD_LOGO } from "@utils/renuxcord";
+import { RENUXCORD_LOGO, RENUXCORD_RUST_URL } from "@utils/renuxcord";
 import { React, SettingsRouter } from "@webpack/common";
 
 import { MacOSVibrancySettings } from "./MacVibrancySettings";
@@ -182,6 +182,11 @@ function VencordSettings() {
                         Icon={GithubIcon}
                         text="View Source Code"
                         action={() => VencordNative.native.openExternal("https://github.com/" + gitRemote)}
+                    />
+                    <QuickAction
+                        Icon={GithubIcon}
+                        text="Renuxcord RUST"
+                        action={() => VencordNative.native.openExternal(RENUXCORD_RUST_URL)}
                     />
                     {IS_DEV && <QuickAction
                         Icon={PaintbrushIcon}

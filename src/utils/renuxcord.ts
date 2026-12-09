@@ -19,3 +19,6 @@ const LOGO_SVG = "<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'>"
 
 /** Renuxcord logo as an SVG data URI */
 export const RENUXCORD_LOGO = "data:image/svg+xml," + encodeURIComponent(LOGO_SVG);
+
+/** Renuxcord RUST, the Renuxcord mod for Discord Phoenix (Discord's native Rust client) */
+export const RENUXCORD_RUST_URL = "https://github.com/Renuxchan/Renuxcord-RUST";
